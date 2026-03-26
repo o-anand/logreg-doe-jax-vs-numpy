@@ -1,0 +1,22 @@
+# Core
+jax>=0.7.0
+jaxlib>=0.7.0
+optax>=0.2.7
+
+# Data
+numpy>=1.24.0
+h5py>=3.8.0          # Experiment 1: cats dataset (.h5 format)
+openml>=0.14.0       # Experiment 2: HIGGS dataset (auto-download)
+pandas>=2.0.0
+
+# Visualization
+plotly>=5.18.0
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: local GPU support
+# For CUDA, install jaxlib with CUDA support separately:
+# pip install --upgrade "jax[cuda12_pip]" -f https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
+# Otherwise JAX runs on CPU (slower but correct)
