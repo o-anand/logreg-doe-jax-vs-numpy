@@ -281,7 +281,7 @@ logreg-doe-jax-vs-numpy/
 ## Quickstart
 
 ```bash
-git clone https://github.com/theRayDev/logreg-doe-jax-vs-numpy
+git clone https://github.com/o-anand/logreg-doe-jax-vs-numpy
 cd logreg-doe-jax-vs-numpy
 pip install -r requirements.txt
 ```
